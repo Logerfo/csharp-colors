@@ -68,7 +68,7 @@
         "typescript": "7.1.2",
         "@types/vscode": "1.14.0",
         "webpack": "5.114.2",
-        "webpack-cli": "7.3.3"
+        "webpack-cli": "7.3.4"
     },
     "dependencies": {
         "color": "^5.0.0",
